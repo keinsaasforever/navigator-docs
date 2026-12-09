@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "KeinSaaS Navigator",
+  "name": "keinsaas Navigator",
   "colors": {
     "primary": "#2563EB",
     "light": "#14B8A6",
@@ -104,6 +104,10 @@
   "navbar": {
     "links": [
       {
+        "label": "keinsaas.com",
+        "href": "https://www.keinsaas.com"
+      },
+      {
         "label": "Support",
         "href": "mailto:support@keinsaas.com"
       }
@@ -128,9 +132,33 @@
   },
   "footer": {
     "socials": {
+      "website": "https://www.keinsaas.com",
       "x": "https://x.com/keinsaas",
-      "github": "https://github.com/keinsaas",
+      "github": "https://github.com/keinsaasforever",
       "linkedin": "https://linkedin.com/company/keinsaas"
-    }
+    },
+    "links": [
+      {
+        "header": "keinsaas",
+        "items": [
+          {
+            "label": "Website",
+            "href": "https://www.keinsaas.com"
+          },
+          {
+            "label": "Navigator",
+            "href": "https://www.keinsaas.com/navigator"
+          },
+          {
+            "label": "Sales Agent docs",
+            "href": "https://sales-docs.keinsaas.com"
+          },
+          {
+            "label": "GitHub",
+            "href": "https://github.com/keinsaasforever"
+          }
+        ]
+      }
+    ]
   }
 }
